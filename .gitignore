@@ -1,0 +1,35 @@
+# --- Python Virtual Environment ---
+# Exclude the virtual environment folder
+.venv/
+venv/
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+
+# --- Local Data Warehouse ---
+# Exclude your local DuckDB database file
+*.db
+*.duckdb
+f1_warehouse.db
+data/*
+
+# --- dbt ---
+# Exclude dbt build artifacts and logs
+f1_analytics/logs/
+f1_analytics/target/
+f1_analytics/dbt_packages/
+f1_analytics/dbt_modules/
+
+# --- Environment & Secrets ---
+# Exclude local environment variables and sensitive files
+.env
+*.env
+*.env.*
+secrets.yml
+*.key
+
+# --- OS Specific ---
+# Mac
+.DS_Store
+
+

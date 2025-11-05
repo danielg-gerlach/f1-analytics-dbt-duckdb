@@ -1,0 +1,20 @@
+version: 2
+sources: 
+  - name: raw_f1 
+    schema: raw
+    tables: 
+      - name: races
+      - name: results
+      - name: drivers
+      - name: status
+      - name: sprint_results
+      - name: seasons
+      - name: qualifying
+      - name: pit_stops
+      - name: lap_times
+      - name: driver_standings
+      - name: constructors
+      - name: constructor_standings
+      - name: constructor_results
+      - name: circuits
+
